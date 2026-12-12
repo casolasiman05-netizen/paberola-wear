@@ -1,0 +1,442 @@
+[
+  {
+    "id": "CLO-P-0001",
+    "name": "Classic T-shirt",
+    "category": "Tops",
+    "type": "Top",
+    "description": "Cut from breathable combed organic cotton with a relaxed, everyday drape. Finished with a clean ribbed crew neckline designed for effortless layering.",
+    "price": 590,
+    "colors": [
+      {
+        "name": "Butter Yellow",
+        "hex": "#F3DF99",
+        "season": "Spring",
+        "image": "/assets/products/classic-t-shirt-butter-yellow.jpg"
+      },
+      {
+        "name": "Blush Pink",
+        "hex": "#E8B4BC",
+        "season": "Spring",
+        "image": "/assets/products/classic-t-shirt-blush-pink.jpg"
+      }
+    ]
+  },
+  {
+    "id": "CLO-P-0002",
+    "name": "Button-up Shirt",
+    "category": "Tops",
+    "type": "Top",
+    "description": "Tailored from crisp lightweight cotton poplin with a structured collar and concealed placket. Pairs seamlessly with high-waisted trousers or casual denim.",
+    "price": 1190,
+    "colors": [
+      {
+        "name": "Icy White",
+        "hex": "#F4F6F8",
+        "season": "Deep Winter",
+        "image": "/assets/products/button-up-shirt-icy-white.jpg"
+      },
+      {
+        "name": "Midnight Navy",
+        "hex": "#1D2B44",
+        "season": "Deep Winter",
+        "image": "/assets/products/button-up-shirt-midnight-navy.jpg"
+      }
+    ]
+  },
+  {
+    "id": "CLO-P-0003",
+    "name": "Blouse",
+    "category": "Tops",
+    "type": "Top",
+    "description": "Softly draped woven blouse featuring delicate gathered cuffs and a fluid neckline. Crafted to move gracefully from workday meetings to evening dinners.",
+    "price": 1290,
+    "colors": [
+      {
+        "name": "Sky Blue",
+        "hex": "#98C1D9",
+        "season": "Spring",
+        "image": "/assets/products/blouse-sky-blue.jpg"
+      },
+      {
+        "name": "Soft Coral",
+        "hex": "#E58A7B",
+        "season": "Spring",
+        "image": "/assets/products/blouse-soft-coral.jpg"
+      }
+    ]
+  },
+  {
+    "id": "CLO-P-0004",
+    "name": "Knit Sweater",
+    "category": "Knitwear",
+    "type": "Knitwear",
+    "description": "Medium-weight ribbed knit pullover spun from a soft cotton-wool blend for cozy warmth. Designed with slightly dropped shoulders and neat rib-knit trims.",
+    "price": 1690,
+    "colors": [
+      {
+        "name": "Rust",
+        "hex": "#A44A32",
+        "season": "Autumn",
+        "image": "/assets/products/knit-sweater-rust.jpg"
+      },
+      {
+        "name": "Camel",
+        "hex": "#C19A6B",
+        "season": "Autumn",
+        "image": "/assets/products/knit-sweater-camel.jpg"
+      }
+    ]
+  },
+  {
+    "id": "CLO-P-0005",
+    "name": "Cardigan",
+    "category": "Knitwear",
+    "type": "Knitwear",
+    "description": "Fine-gauge button-front cardigan with horn-style buttons and a relaxed boxy silhouette. Ideal for wearing buttoned up as a top or layered open over tees.",
+    "price": 1790,
+    "colors": [
+      {
+        "name": "Emerald",
+        "hex": "#1F5E4B",
+        "season": "Deep Winter",
+        "image": "/assets/products/cardigan-emerald.jpg"
+      },
+      {
+        "name": "Black",
+        "hex": "#1C1917",
+        "season": "Deep Winter",
+        "image": "/assets/products/cardigan-black.jpg"
+      }
+    ]
+  },
+  {
+    "id": "CLO-P-0006",
+    "name": "Straight-leg Jeans",
+    "category": "Jeans",
+    "type": "Jeans",
+    "description": "Classic five-pocket straight-leg denim woven from sturdy non-stretch cotton twill. Features a flattering mid-to-high rise and a clean ankle-skimming hem.",
+    "price": 1890,
+    "colors": [
+      {
+        "name": "Midnight Navy",
+        "hex": "#1D2B44",
+        "season": "Deep Winter",
+        "image": "/assets/products/straight-leg-jeans-midnight-navy.jpg"
+      },
+      {
+        "name": "Charcoal",
+        "hex": "#3A3B3C",
+        "season": "Deep Winter",
+        "image": "/assets/products/straight-leg-jeans-charcoal.jpg"
+      }
+    ]
+  },
+  {
+    "id": "CLO-P-0007",
+    "name": "Wide-leg Jeans",
+    "category": "Jeans",
+    "type": "Jeans",
+    "description": "High-waisted wide-leg denim with an elongated silhouette and soft garment-washed finish. Engineered for relaxed movement with subtle front utility stitching.",
+    "price": 1990,
+    "colors": [
+      {
+        "name": "Camel",
+        "hex": "#C19A6B",
+        "season": "Autumn",
+        "image": "/assets/products/wide-leg-jeans-camel.jpg"
+      },
+      {
+        "name": "Chestnut",
+        "hex": "#6E473B",
+        "season": "Autumn",
+        "image": "/assets/products/wide-leg-jeans-chestnut.jpg"
+      }
+    ]
+  },
+  {
+    "id": "CLO-P-0008",
+    "name": "Tailored Trousers",
+    "category": "Bottoms",
+    "type": "Bottom",
+    "description": "High-rise pleated trousers crafted from smooth suiting twill with crisp front creases. Designed with side slip pockets and a fluid full-length leg.",
+    "price": 1850,
+    "colors": [
+      {
+        "name": "Olive",
+        "hex": "#6B7042",
+        "season": "Autumn",
+        "image": "/assets/products/tailored-trousers-olive.jpg"
+      },
+      {
+        "name": "Chestnut",
+        "hex": "#6E473B",
+        "season": "Autumn",
+        "image": "/assets/products/tailored-trousers-chestnut.jpg"
+      }
+    ]
+  },
+  {
+    "id": "CLO-P-0009",
+    "name": "Pleated Skirt",
+    "category": "Bottoms",
+    "type": "Bottom",
+    "description": "A-line midi skirt featuring crisp knife pleats and a comfortable elasticated back waistband. Moves effortlessly with a lightweight woven satin-matte finish.",
+    "price": 1490,
+    "colors": [
+      {
+        "name": "Mint",
+        "hex": "#A8D5BA",
+        "season": "Spring",
+        "image": "/assets/products/pleated-skirt-mint.jpg"
+      },
+      {
+        "name": "Peach",
+        "hex": "#F2B8A0",
+        "season": "Spring",
+        "image": "/assets/products/pleated-skirt-peach.jpg"
+      }
+    ]
+  },
+  {
+    "id": "CLO-P-0010",
+    "name": "Midi Dress",
+    "category": "Dresses",
+    "type": "Dress",
+    "description": "Timeless linen-blend midi dress with a gently fitted bodice and softly flared skirt. Includes discreet side-seam pockets and breathable natural lining.",
+    "price": 2290,
+    "colors": [
+      {
+        "name": "Rust",
+        "hex": "#A44A32",
+        "season": "Autumn",
+        "image": "/assets/products/midi-dress-rust.jpg"
+      },
+      {
+        "name": "Mustard",
+        "hex": "#D4A03C",
+        "season": "Autumn",
+        "image": "/assets/products/midi-dress-mustard.jpg"
+      }
+    ]
+  },
+  {
+    "id": "CLO-P-0011",
+    "name": "Utility Jumpsuit",
+    "category": "Dresses",
+    "type": "One-piece",
+    "description": "All-in-one tailored cotton-twill jumpsuit with a belted waist and chest patch pockets. Offers an effortless, structured silhouette with rolled-cuff versatility.",
+    "price": 2490,
+    "colors": [
+      {
+        "name": "Olive",
+        "hex": "#6B7042",
+        "season": "Autumn",
+        "image": "/assets/products/utility-jumpsuit-olive.jpg"
+      },
+      {
+        "name": "Camel",
+        "hex": "#C19A6B",
+        "season": "Autumn",
+        "image": "/assets/products/utility-jumpsuit-camel.jpg"
+      }
+    ]
+  },
+  {
+    "id": "CLO-P-0012",
+    "name": "Structured Blazer",
+    "category": "Outerwear",
+    "type": "Outerwear",
+    "description": "Single-breasted tailored blazer with lightly padded shoulders and crisp notched lapels. Fully lined in smooth twill for polished all-day layering.",
+    "price": 2890,
+    "colors": [
+      {
+        "name": "Charcoal",
+        "hex": "#3A3B3C",
+        "season": "Deep Winter",
+        "image": "/assets/products/structured-blazer-charcoal.jpg"
+      },
+      {
+        "name": "Burgundy",
+        "hex": "#6E2630",
+        "season": "Deep Winter",
+        "image": "/assets/products/structured-blazer-burgundy.jpg"
+      }
+    ]
+  },
+  {
+    "id": "CLO-P-0013",
+    "name": "Long Coat",
+    "category": "Outerwear",
+    "type": "Outerwear",
+    "description": "Double-faced wool-blend overcoat tailored in a relaxed calf-length cut with deep welt pockets. Finished with a storm lapel and tie belt for refined cold-weather polish.",
+    "price": 3490,
+    "colors": [
+      {
+        "name": "Camel",
+        "hex": "#C19A6B",
+        "season": "Autumn",
+        "image": "/assets/products/long-coat-camel.jpg"
+      },
+      {
+        "name": "Chestnut",
+        "hex": "#6E473B",
+        "season": "Autumn",
+        "image": "/assets/products/long-coat-chestnut.jpg"
+      }
+    ]
+  },
+  {
+    "id": "CLO-P-0014",
+    "name": "Pullover Hoodie",
+    "category": "Loungewear",
+    "type": "Loungewear",
+    "description": "Heavyweight brushed French terry hoodie with a double-layered hood and kangaroo pocket. Washed for lived-in softness while holding a clean boxy shape.",
+    "price": 1390,
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#1C1917",
+        "season": "Deep Winter",
+        "image": "/assets/products/pullover-hoodie-black.jpg"
+      },
+      {
+        "name": "Emerald",
+        "hex": "#1F5E4B",
+        "season": "Deep Winter",
+        "image": "/assets/products/pullover-hoodie-emerald.jpg"
+      }
+    ]
+  },
+  {
+    "id": "CLO-P-0015",
+    "name": "Pajama Set",
+    "category": "Loungewear",
+    "type": "Loungewear",
+    "description": "Two-piece piped modal-cotton sleepwear set with a notched-collar button top and drawstring trousers. Ultra-soft and breathable for restful nights and slow mornings.",
+    "price": 1450,
+    "colors": [
+      {
+        "name": "Blush Pink",
+        "hex": "#E8B4BC",
+        "season": "Spring",
+        "image": "/assets/products/pajama-set-blush-pink.jpg"
+      },
+      {
+        "name": "Butter Yellow",
+        "hex": "#F3DF99",
+        "season": "Spring",
+        "image": "/assets/products/pajama-set-butter-yellow.jpg"
+      }
+    ]
+  },
+  {
+    "id": "CLO-P-0016",
+    "name": "Tote Bag",
+    "category": "Bags",
+    "type": "Bag · Tote",
+    "description": "Architectural everyday tote crafted from pebbled vegan leather with reinforced top handles. Spacious enough for a 14-inch laptop and daily essentials.",
+    "price": 1890,
+    "colors": [
+      {
+        "name": "Camel",
+        "hex": "#C19A6B",
+        "season": "Autumn",
+        "image": "/assets/products/tote-bag-camel.jpg"
+      },
+      {
+        "name": "Burnt Orange",
+        "hex": "#C45B28",
+        "season": "Autumn",
+        "image": "/assets/products/tote-bag-burnt-orange.jpg"
+      }
+    ]
+  },
+  {
+    "id": "CLO-P-0017",
+    "name": "Crossbody Bag",
+    "category": "Bags",
+    "type": "Bag · Crossbody",
+    "description": "Compact saddle-inspired crossbody bag with an adjustable leather strap and magnetic flap closure. Designed with an interior zip pocket to keep essentials organized.",
+    "price": 1590,
+    "colors": [
+      {
+        "name": "Black",
+        "hex": "#1C1917",
+        "season": "Deep Winter",
+        "image": "/assets/products/crossbody-bag-black.jpg"
+      },
+      {
+        "name": "Burgundy",
+        "hex": "#6E2630",
+        "season": "Deep Winter",
+        "image": "/assets/products/crossbody-bag-burgundy.jpg"
+      }
+    ]
+  },
+  {
+    "id": "CLO-P-0018",
+    "name": "Backpack",
+    "category": "Bags",
+    "type": "Bag · Backpack",
+    "description": "Minimalist commuter backpack in water-resistant matte canvas with padded shoulder straps. Features a sleek front zip compartment and cushioned laptop sleeve.",
+    "price": 2190,
+    "colors": [
+      {
+        "name": "Olive",
+        "hex": "#6B7042",
+        "season": "Autumn",
+        "image": "/assets/products/backpack-olive.jpg"
+      },
+      {
+        "name": "Chestnut",
+        "hex": "#6E473B",
+        "season": "Autumn",
+        "image": "/assets/products/backpack-chestnut.jpg"
+      }
+    ]
+  },
+  {
+    "id": "CLO-P-0019",
+    "name": "Clutch",
+    "category": "Bags",
+    "type": "Bag · Clutch",
+    "description": "Softly pleated evening clutch with a sculptural magnetic frame and detachable chain strap. Sized to carry your phone, cards, and evening touch-ups.",
+    "price": 1250,
+    "colors": [
+      {
+        "name": "Soft Coral",
+        "hex": "#E58A7B",
+        "season": "Spring",
+        "image": "/assets/products/clutch-soft-coral.jpg"
+      },
+      {
+        "name": "Peach",
+        "hex": "#F2B8A0",
+        "season": "Spring",
+        "image": "/assets/products/clutch-peach.jpg"
+      }
+    ]
+  },
+  {
+    "id": "CLO-P-0020",
+    "name": "Shoulder Bag",
+    "category": "Bags",
+    "type": "Bag · Shoulder",
+    "description": "Sleek crescent shoulder bag in smooth matte leather with tonal stitching and brushed metal hardware. Sits comfortably under the arm for effortless day-to-night wear.",
+    "price": 1750,
+    "colors": [
+      {
+        "name": "Midnight Navy",
+        "hex": "#1D2B44",
+        "season": "Deep Winter",
+        "image": "/assets/products/shoulder-bag-midnight-navy.jpg"
+      },
+      {
+        "name": "Icy White",
+        "hex": "#F4F6F8",
+        "season": "Deep Winter",
+        "image": "/assets/products/shoulder-bag-icy-white.jpg"
+      }
+    ]
+  }
+]

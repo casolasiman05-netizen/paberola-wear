@@ -1,0 +1,29 @@
+import type { Metadata } from 'next';
+import './globals.css';
+import '@/styles/customer.css';
+import '@/styles/portal.css';
+
+export const metadata: Metadata = {
+  title: 'Celeste | Timeless Style',
+  description: 'Celeste by PABEROLA — Elevated everyday clothing and essentials.',
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body>{children}</body>
+    </html>
+  );
+}
